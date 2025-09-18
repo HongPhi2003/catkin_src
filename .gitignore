@@ -1,0 +1,26 @@
+# Catkin build artifacts
+build/
+devel/
+logs/
+install/
+
+# Catkin tools metadata
+.catkin_tools/
+
+# Output files (quá lớn, không cần version control)
+output.pcd
+pointcloud.bag
+
+# Python cache
+*.pyc
+__pycache__/
+
+# Editor / system files
+*~
+*.swp
+.DS_Store
+.vscode/
+.idea/
+
+# Shared libraries (không cần push)
+*.so
