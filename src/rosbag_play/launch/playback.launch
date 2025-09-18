@@ -1,0 +1,5 @@
+<launch>
+  <node pkg="rosbag_play" type="bag_playback.py" name="bag_playback_node" output="screen">
+    <param name="bag_path" value="/workspace/datasets/indoor/indoor_forward_5_snapdragon_with_gt.bag" />
+  </node>
+</launch>
